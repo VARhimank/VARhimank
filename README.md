@@ -1,7 +1,25 @@
-# [![waylon walker header](https://github.com/VARhimank/VARhimank/blob/main/header.gif)](https://www.linkedin.com/in/himank-varshney-42b96717a/)
+👋 Hello! I’m Himank Varshney, a Computer Science student from India with a passion for web development and programming.
 
-Hello 🟢 My name is Himank Varshney and I am a CSE college student. I have interests in **🟢HTML**, **🟢CSS** and **🟢C++** and I can **🟢Design** as well. I'm from India. You can contact me using 🟢[LinkedIn](https://www.linkedin.com/in/himank-varshney-42b96717a/). I have a lot to learn and I hope you give me the opportunity !
+💻 Skills & Interests:
 
-📗I use C/C++ for coding | 🐍Will start learning python soon | 🚵‍♂️Recent Activity :<a href="https://github.com/VARhimank/MLH-Local-Hack-Day">[Click here]</a>⛳
+Languages: C, C++ (currently learning Python 🐍)
 
-🍀![](https://komarev.com/ghpvc/?username=VARhimank&color=brightgreen)🚙
+Web: HTML, CSS
+
+Design: UI/UX and creative design
+
+🌱 What I’m learning:
+
+Exploring Python for backend and AI projects
+
+Building responsive and interactive web applications
+
+📫 Let’s connect:
+
+LinkedIn
+
+🚀 Recent Activity:
+
+MLH Local Hack Day Project
+
+🍀 Visitors:
