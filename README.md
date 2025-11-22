@@ -8,6 +8,8 @@ I have interests in **🟢HTML**, **🟢CSS** and **🟢C++** and I can **🟢De
 I'm from India. You can contact me using 🟢[LinkedIn](https://www.linkedin.com/in/himank-varshney-42b96717a/). \
 I have a lot to learn and I hope you give me the opportunity!
 
-📗 I use C/C++ for coding | 🐍 Will start learning Python soon | 🚵‍♂️ Recent Activity" <a href="https://github.com/VARhimank/MLH-Local-Hack-Day">[Click here]</a> ⛳
+- 📗 I use C/C++ for coding
+- 🐍 Will start learning Python soon
+- 🚵‍♂️ <a href="https://github.com/VARhimank/MLH-Local-Hack-Day">Recent Activity</a> ⛳
 
 🍀 ![](https://komarev.com/ghpvc/?username=VARhimank&color=brightgreen) 🚙
